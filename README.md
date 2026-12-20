@@ -38,10 +38,10 @@ Análise baseada nas correlações de Spearman (ρ) como medida principal e Pear
 
 ## Resultados
 
-- **H1 — inconclusiva.** Dos 28 pares possíveis, 5 têm n ≥ 3 e nenhum chega a n = 20. Os métodos quase nunca foram aplicados na mesma amostra.
-- **H2 — indícios, pouco consistentes.** Umidade × Su CU: ρ = −0,64 (n = 110). Peso específico × Su CU: 0,35; × Su DSS: 0,38. A relação com o índice de vazios (n = 10) é elevada, mas o n é baixo. As relações mudam com a faixa de plausibilidade adotada.
-- **H3 — relação mais clara.** `qc` × Su CU: ρ = 0,79 (n = 256). `qc` × Su DSS: 0,71 (n = 159). `fs` × Su CU: 0,62. `u2` e `Rf` têm correlação fraca na maior parte dos casos.
-
+- **H1 — inconclusiva.** Poucos pares possíveis dificulta a confirmação de correlação, nenhum par de variáveis avaliado chega a n = 20.
+- **H2 — indícios, pouco consistentes.** Índicio de correlação entre resistência não drenada e umidade, peso específico e índice de vazios. As relações mudam com a faixa de plausibilidade adotada.
+- **H3 — relação mais clara.** Correlação significativa entre resistência não drenada e resistência de ponta e atrito lateral. Correlação fraca para poropressão e razão de atrito.
+  
 ## Limitações
 
 - Dados desiguais entre propriedades físicas e de testes de laboratório, dificultando a conclusividade da análise.
@@ -54,7 +54,7 @@ Análise baseada nas correlações de Spearman (ρ) como medida principal e Pear
 .
 ├── DADOS/
 │   └── coupled-cpt-laboratory-full.csv
-├── MVP_Análise_de_Dados_e_Boas_Práticas.ipynb
+├── MVP_Sprint_3_Felipe_BRSM.ipynb
 └── README.md
 ```
 
