@@ -29,8 +29,8 @@ No contexto da engenharia geotécnica, investigar, de forma exploratória, a cor
 |---|---|
 | **D1** — tipo de solo | Manter solos finos (SBT de Robertson 2010, zonas 1 a 4) |
 | **D2** — variáveis | Retirar 7 colunas sem relação direta com a Su (resistência drenada e rigidez) |
-| **D3** — plausibilidade | Três cenários de faixas (restrito, aceitável, amplo); adotado o **aceitável** |
-| **D4** — valores fora da faixa | Anular só o valor (`NaN`), mantendo a linha |
+| **D3** — tolerância | Três cenários de faixas (restrito, aceitável, amplo); adotado o **aceitável** |
+| **D4** — tratamento de espúrios | Anular só o valor (`NaN`), mantendo a linha |
 
 Resultado: `df_filtrado` com 1.008 linhas (SBT 1 a 4, cenário aceitável).
 
