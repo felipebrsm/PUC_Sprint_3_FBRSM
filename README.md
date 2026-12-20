@@ -3,11 +3,11 @@
 MVP — Análise de Dados e Boas Práticas · Pós-graduação em Ciência de Dados e Analytics (PUC)
 **Autor:** Felipe Barreto Ribeiro Santos Macedo · **Matrícula:** 4052026000629 · **Entrega:** 20/12/2026
 
-**Notebook no Colab:** [[PREENCHER: link]]
+**Notebook no Colab:** https://colab.research.google.com/drive/1OJtLQv98eSejvJtzq-QFWMjpT3oROzCv#scrollTo=mvp-001
 
 ## Objetivo
 
-Investigar, de forma exploratória, a correlação entre resultados de CPT (`qc`, `fs`, `Rf`, `u2`), propriedades físicas e resistência não drenada (Su) medida em laboratório.
+No contexto da engenharia geotécnica, investigar, de forma exploratória, a correlação entre resultados de CPT, propriedades físicas e resistência não drenada (Su) medida em laboratório.
 
 | Hipótese | Pergunta |
 |---|---|
@@ -18,11 +18,9 @@ Investigar, de forma exploratória, a correlação entre resultados de CPT (`qc`
 ## Dados
 
 - **Dataset:** *CPT and laboratory — paired geotechnical properties* (Felić, Yaz & Tschuchnigg, TU Graz, 2026), V1.
-- **Tamanho:** 1.544 linhas × 34 colunas; 16 locais (Áustria, Austrália, Holanda, Noruega); 148 CPTs e 368 amostras.
-- **Licença:** CC BY 4.0. Artigo: *Data in Brief* 69, 113428 (DOI 10.1016/j.dib.2026.113428). Repositório: Zenodo 10.5281/zenodo.24394288.
-- **Arquivo:** `DADOS/coupled-cpt-laboratory-full.csv` (lido diretamente deste repositório pelo notebook).
+- **Arquivo:** `DADOS/coupled-cpt-laboratory-full.csv`.
 
-## Método
+## Transformações nos Dados
 
 | Decisão | Escolha |
 |---|---|
@@ -33,7 +31,7 @@ Investigar, de forma exploratória, a correlação entre resultados de CPT (`qc`
 
 Resultado: `df_filtrado` com 1.008 linhas (SBT 1 a 4, cenário aceitável).
 
-**Correlação:** Spearman (ρ) como medida principal e Pearson (r) como comparação. Leitura: |ρ| < 0,3 fraca; 0,3–0,6 moderada; > 0,6 elevada. Pares com n ≥ 20 são a base para conclusão.
+Análise baseada nas correlações de Spearman (ρ) como medida principal e Pearson (r) como comparação.
 
 ## Resultados
 
@@ -43,16 +41,9 @@ Resultado: `df_filtrado` com 1.008 linhas (SBT 1 a 4, cenário aceitável).
 
 ## Limitações
 
-- Dados desiguais entre métodos de Su e poucos pares em comum.
-- Registros não independentes (várias linhas por CPT e por amostra), então o n efetivo é menor que o n contado.
-- A Holanda concentra 55% das linhas, e alguns parâmetros existem só em alguns países.
-- Os códigos do SBT 1 a 4 são analisados juntos, e o SBT vem do próprio CPT.
-- Faixas de plausibilidade provisórias. Análise descritiva, sem testes de significância nem previsão.
-
-## Como executar
-
-1. Abra o notebook no Google Colab (link acima) ou localmente com Python 3 (`pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`).
-2. Execute **Ambiente → Reiniciar e executar tudo**. O CSV é lido da URL do repositório, sem upload manual.
+- Dados desiguais entre propriedades físicas e de testes de laboratório, dificultando a conclusividade da análise.
+- Faixas de plausibilidade provisórias.
+- Análise descritiva, sem testes de significância nem previsão.
 
 ## Estrutura
 
@@ -71,4 +62,5 @@ Resultado: `df_filtrado` com 1.008 linhas (SBT 1 a 4, cenário aceitável).
 
 ## Uso de IA
 
-Claude (Anthropic) foi usado como auxílio em programação, revisão crítica, redação de textos e verificação de coerência. As escolhas do trabalho e a conclusão são do autor.
+Claude (Anthropic) foi usado como auxílio em programação, revisão crítica, e verificação de coerência. As escolhas do trabalho e a conclusão são do autor.
+
