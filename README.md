@@ -1,7 +1,10 @@
 # Análise de dados de ensaios geotécnicos *in situ* e de laboratório
 
-MVP — Análise de Dados e Boas Práticas · Pós-graduação em Ciência de Dados e Analytics (PUC)
-**Autor:** Felipe Barreto Ribeiro Santos Macedo · **Matrícula:** 4052026000629 · **Entrega:** 20/12/2026
+MVP — Análise de Dados e Boas Práticas
+Pós-graduação em Ciência de Dados e Analytics (PUC)
+**Autor:** Felipe Barreto Ribeiro Santos Macedo 
+**Matrícula:** 4052026000629 
+**Entrega:** 20/12/2026
 
 **Notebook no Colab:** https://colab.research.google.com/github/felipebrsm/PUC_Sprint_3_FBRSM/blob/main/MVP_Sprint_3_Felipe_BRSM.ipynb
 
@@ -42,7 +45,7 @@ Análise baseada nas correlações de Spearman (ρ) como medida principal e Pear
 ## Limitações
 
 - Dados desiguais entre propriedades físicas e de testes de laboratório, dificultando a conclusividade da análise.
-- Faixas de plausibilidade provisórias.
+- Faixas de plausibilidade estimadas.
 - Análise descritiva, sem testes de significância nem previsão.
 
 ## Estrutura
@@ -58,7 +61,6 @@ Análise baseada nas correlações de Spearman (ρ) como medida principal e Pear
 ## Referências
 
 - Felić, H., Yaz, A., Tschuchnigg, F. (2026). A Dataset for data-driven soil characterization: cone penetration test soundings and CPT-coupled laboratory parameters (V1). *Data in Brief*, 69, 113428.
-- Robertson, P. K. (2010). Soil behaviour type from the CPT: an update. *2nd International Symposium on Cone Penetration Testing*.
 
 ## Uso de IA
 
