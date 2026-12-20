@@ -3,7 +3,7 @@
 MVP — Análise de Dados e Boas Práticas · Pós-graduação em Ciência de Dados e Analytics (PUC)
 **Autor:** Felipe Barreto Ribeiro Santos Macedo · **Matrícula:** 4052026000629 · **Entrega:** 20/12/2026
 
-**Notebook no Colab:** https://colab.research.google.com/drive/1OJtLQv98eSejvJtzq-QFWMjpT3oROzCv#scrollTo=mvp-001
+**Notebook no Colab:** https://colab.research.google.com/github/felipebrsm/PUC_Sprint_3_FBRSM/blob/main/MVP_Sprint_3_Felipe_BRSM.ipynb
 
 ## Objetivo
 
